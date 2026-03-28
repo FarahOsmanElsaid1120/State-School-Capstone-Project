@@ -1,0 +1,293 @@
+body{
+  margin: 0;
+}
+
+header {
+  background-color:rgb(52, 2, 85);
+  color: white;
+ margin: -20px;
+ padding: 10px;
+  text-align:center;
+  position: sticky;
+  top:0;
+  z-index:1000;
+}
+
+.title{
+  background-color:rgb(52, 2, 85);
+  color:white;
+  font-size:48px;
+  letter-spacing:2px;
+  margin:10px 0;
+  padding: 50px;
+  text-align: center;
+  margin:-20px;
+}
+
+.navbar{
+text-align: center;
+}
+
+nav{
+  display: flex;
+  justify-content:center;
+  gap:40px;
+ margin-bottom:15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+ font-size: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  font-weight:500;
+}
+.slideshow{
+  width:100%;
+  height:400px;
+  position:relative;
+  overflow:hidden;
+}
+.slideshow img {
+position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity: 0;
+  animation: slide 15s infinite ease-in-out;
+}
+/* Each image appears at different times - 3 seconds apart */
+.slideshow img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.slideshow img:nth-child(2) {
+  animation-delay: 3s;
+}
+
+.slideshow img:nth-child(3) {
+  animation-delay: 6s;
+}
+
+.slideshow img:nth-child(4) {
+  animation-delay: 9s;
+}
+
+.slideshow img:nth-child(5) {
+  animation-delay: 12s;
+}
+/* Animation keyframes - controls fade in and fade out */
+@keyframes slide {
+  0% {
+    opacity: 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 1;
+  }
+  26% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.about {
+  background-image: url("https://yamunah96.github.io/school-webpage-2/assets/homeBg.png");
+  background-size: cover;
+  width: 1300px;
+  height: 500px;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px;
+  
+}
+
+h2{
+color: rgb(52, 2, 85);
+font-size: 30px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.about p{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.about ol{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.about-image img{
+width: 400px; 
+  height: 275px;
+  border-radius:20px;
+
+}
+.about-container {
+    display: flex;
+    align-items: flex-start; /* aligns top */
+    justify-content: space-between;
+}
+
+.about-text {
+    width: 60%;
+}
+
+.about-image {
+    width: 35%;
+}
+.about-community img{
+  width: 375px; 
+  height: 150px;
+  border-radius:20px;
+  position: relative;
+  top: -50px
+}
+
+
+.who-container {
+  display: flex;
+  align-items: center;
+  gap:100px;
+ 
+}
+
+.who-image img {
+  width: 500px;
+  border-radius: 10px;
+  padding-left: 100px;
+}
+
+
+/* TEXT SIDE */
+.who-text {
+  max-width: 500px;
+}
+
+/* "Who We Are" */
+.who-text h3 {
+  color: orange;
+  margin-bottom: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main heading */
+.Learn {
+  font-size: 40px;
+  color: rgb(52, 2, 85);
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+.who-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.card {
+  background-color: white;
+  width: 260px;
+  height: 370px;
+  border-radius: 20px;
+  box-shadow:0px 10px 15px -3px rgba(0, 0, 0, 0.3);
+  margin-top: 10px;
+  padding: 5px;
+  text-align: center;cursor: pointer;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card img {
+  width: 260px;
+  height: 190px;
+  border-radius: 20px;
+}
+
+.container {
+  
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding-bottom: 30px;
+}
+.card:hover {
+transform: scale(1.08); 
+ box-shadow:0px 10px 15px -3px rgba(122, 8, 163, 0.904);
+}
+.cards{
+  text-align: center;
+  color: orange;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.homee{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ justify-content: center;
+}
+.homee :hover{
+  background-color: rgb(228, 226, 108);
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.aboutt{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ justify-content: center;
+}
+.aboutt:hover{
+  background-color: rgb(228, 226, 108);
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.eventss{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ justify-content: center;
+}
+.eventss:hover{
+  background-color: rgb(228, 226, 108);
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+footer {
+  padding: 20px;
+  background-color:#383737;
+  padding-bottom: 20px;
+}
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.footer-box h3{
+color: orange;
+}
+
+.footer-box p{
+color: rgb(255, 255, 255);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+iframe{
+  width: 400px;
+  height: 250px;
+}
